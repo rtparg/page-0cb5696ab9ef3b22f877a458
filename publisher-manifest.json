@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "67630c4e5c4b2d7293ee77ab",
+  "owner": "rtparg",
+  "repo": "page-0cb5696ab9ef3b22f877a458",
+  "title": "SSRSub",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "0cb5696ab9ef3b22f877a458",
+      "a": "SSRSub",
+      "b": "稳定全球clash加速器",
+      "entity": "SSRSub",
+      "brand": "SSRSub",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "c380cc92f5b82e36b382902641ee7e698a4c1114b092388542adcc1838d686be",
+      "content": {
+        "primary_entity": "SSRSub",
+        "keyword1": "SSRSub",
+        "keyword2": "稳定全球clash加速器",
+        "content": {
+          "AI_CLIENTS_INTRO": "SSRSub 订阅可导入 Clash、Shadowrocket、v2rayN 等常见客户端，按你的系统与习惯挑选版本即可。",
+          "AI_CLIENTS_TITLE": "客户端适配选择",
+          "AI_CLOSING_TEXT": "选对套餐后，按设备导入订阅即可开始稳定使用。",
+          "AI_CLOSING_TITLE": "从适合的套餐开始",
+          "AI_DESCRIPTION": "，提供基础版、旗舰版与团队版三档订阅，分别对应 100GB、300GB 与 1000GB 每月流量，可同时在线 3 台、5 台与 20 台设备。旗舰版侧重原生流媒体解锁与 IPLC 专线游戏优化，团队版提供高带宽节点与企业定制路由。年付方案分别为 ¥150、¥350 与 ¥850，适合按设备数量与流量需求挑选。",
+          "AI_FEATURES_INTRO": "从流量、设备数与线路类型三个角度，快速判断适合的订阅档位。",
+          "AI_FEATURES_TITLE": "订阅选择要点",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB，适合手机与电脑共 3 台设备日常浏览和轻量流媒体。",
+          "AI_FEATURE_TEXT_2": "旗舰版每月 300GB，支持 5 台设备，原生流媒体解锁与 IPLC 专线适合游戏和影音。",
+          "AI_FEATURE_TEXT_3": "团队版每月 1000GB，可 20 台设备在线，高带宽节点与企业定制路由适合多人协作。",
+          "AI_FEATURE_TITLE_1": "流量与设备匹配",
+          "AI_FEATURE_TITLE_2": "线路类型差异",
+          "AI_FEATURE_TITLE_3": "多设备团队方案",
+          "AI_GUIDE_INTRO": "选服务、查适配、配订阅，三步完成从购买到可用。",
+          "AI_GUIDE_TITLE": "配置步骤",
+          "AI_HERO_INTRO": "SSRSub 提供基础版、旗舰版与团队版三档订阅，围绕流量、设备数量与线路类型划分，适合个人设备到小型团队的不同需要。",
+          "AI_HERO_SUBTITLE": "按设备与流量挑选订阅",
+          "AI_HIGHLIGHT_1": "三档订阅覆盖 3 至 20 台设备在线",
+          "AI_HIGHLIGHT_2": "旗舰版含 IPLC 专线游戏优化",
+          "AI_HIGHLIGHT_3": "年付方案低至每月约 ¥12.5 起",
+          "AI_PLANS_INTRO": "基础版 ¥15/月、旗舰版 ¥35/月、团队版 ¥85/月，按年付分别为 ¥150、¥350、¥850。流量从 100GB 到 1000GB，设备数从 3 台到 20 台，按实际使用规模对比即可。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据日常设备数量与每月流量，对照基础版、旗舰版与团队版选择合适档位。",
+          "AI_STEP_TEXT_2": "查看所选套餐的流量额度、在线设备数与线路类型，确认满足使用场景。",
+          "AI_STEP_TEXT_3": "在对应客户端中新建订阅并粘贴订阅链接，更新节点后即可连接使用。",
+          "AI_STEP_TITLE_1": "选择订阅服务",
+          "AI_STEP_TITLE_2": "核对适配要求",
+          "AI_STEP_TITLE_3": "配置客户端订阅",
+          "AI_VISUAL_TITLE": "SSRSub 订阅选择",
+          "AI_FAQ_TITLE": "SSRSub 使用与套餐常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "SSRSub 订阅地址从哪里获取？",
+          "AI_FAQ_ANSWER_1": "购买套餐后，在用户中心或订单详情中可查看专属订阅地址。复制该地址，在客户端中粘贴并手动更新即可。",
+          "AI_FAQ_QUESTION_2": "一个账号可以同时在几台设备上使用？",
+          "AI_FAQ_ANSWER_2": "基础版支持 3 台设备同时在线，旗舰版支持 5 台，团队版支持 20 台。具体以所选套餐的设备数量为准。",
+          "AI_FAQ_QUESTION_3": "月付和年付价格差多少？",
+          "AI_FAQ_ANSWER_3": "基础版月付 15 元、年付 150 元；旗舰版月付 35 元、年付 350 元；团队版月付 85 元、年付 850 元。年付相当于按月支付约八折。",
+          "AI_FAQ_QUESTION_4": "团队版适合哪些使用场景？",
+          "AI_FAQ_ANSWER_4": "团队版含 1000GB 月流量和 20 台设备支持，适合小型团队共享、多设备并行或需要企业定制路由的用户。",
+          "AI_FAQ_QUESTION_5": "在路由器上能用 SSRSub 吗？",
+          "AI_FAQ_ANSWER_5": "支持 OpenWrt 或梅林固件的路由器可安装对应插件，导入订阅地址后实现全屋设备加速。具体请参考路由器插件文档。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "w1sn8a.cn",
+    "host": "w1sn8a.cn"
+  },
+  "file_hashes": {
+    "index.html": "dd7c51e2112126cab83ec2b0db4982456d49354996829ab65030aedbbb5c393e",
+    "sitemap.xml": "8c1f073e8dae57ae21269f61abe92189de900d8eaa13267d23096a6f0bf60764",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "b1a9c6165829e0a224c13a0e53f9d5d44d3befc28bc7d947526f190a8b9daeca",
+    "robots.txt": "25f93760f346e6b5657af8ff2c3be6c137fe3b98f9313c8adc6dc3a4077f001a",
+    "139423361abfef59738ef81d829abd93.txt": "482f17a21a3f8c6fb7d5309c59cdeea20b5d5bba4ca43d43f1a6bba82d380442"
+  },
+  "revision": "f2acb92c8a9326ed8a52d7b1b2c018a64a005e2ec0e9e469a307873f91a10982"
+}
